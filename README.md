@@ -1,3 +1,3 @@
 # Disjoint
 
-Build with trust.
+Disjoint fits superintelligence to you.
